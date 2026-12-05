@@ -2,7 +2,7 @@
 
 **Os primeiros pedidos de quem nunca usou IA, com o porquê de cada um.**
 Curso ARCKHÉ AI no formato v5 (página única, dark editorial, público 40+ leigo), em 4 aulas curtas, companheiro do kit
-[IA do Zero](https://linnoff88-dev.github.io/arckhe-ia-do-zero-curso/guia/) (20 pedidos por situação + 10 dicas).
+[IA do Zero](https://linnoff88-dev.github.io/arckhe-ia-do-zero-curso/) (20 pedidos por situação + 10 dicas).
 
 - Página: https://linnoff88-dev.github.io/arckhe-ia-do-zero-curso/
 - Landing: `landing.html` · Curso: `curso.html` (trilha + 4 aulas como views, roteamento por hash)
